@@ -1,16 +1,50 @@
-# buddytalk
+# 💬 BuddyTalk
 
-A new Flutter project.
+A chat app interface built with Flutter, with a phone sign-in flow, profile setup, and light and dark themes.
 
-## Getting Started
+> **Status:** UI prototype. The screens work, but OTP checks are skipped in this version and the chat list shows sample data. Real messaging is not connected yet.
 
-This project is a starting point for a Flutter application.
+## 📱 Screens
 
-A few resources to get you started if this is your first Flutter project:
+| Screen | What it does |
+|---|---|
+| Login | Enter a 10-digit phone number and pick a country code |
+| OTP | Enter the code to continue |
+| Profile setup | Add a photo from the gallery, your details and your location |
+| Home | Chat list, with a light and dark mode switch |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Built with
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter** and **Dart**
+- `country_code_picker` for phone codes
+- `image_picker` for profile photos
+- `geolocator` and `geocoding` for location
+
+## 🚀 Run it
+
+You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) with Dart 3.9.2 or newer.
+
+```bash
+git clone https://github.com/amittiwari08/buddytalk.git
+cd buddytalk
+flutter pub get
+flutter run
+```
+
+## 📁 Structure
+
+```
+lib/
+├── main.dart                     App and theme
+└── screens/
+    ├── login_screen.dart
+    ├── otp_screen.dart
+    ├── user_info_screen.dart
+    └── home_screen.dart
+```
+
+## 🗺️ Next steps
+
+- Real OTP verification
+- A backend for messages and user accounts
+- Chat screen with live messages
